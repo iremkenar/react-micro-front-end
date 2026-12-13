@@ -1,17 +1,25 @@
 # React Micro Frontend
 
-A simple React micro frontend example: a host on port 3000 loads a `Header` component from a remote on port 5001 at runtime, using Vite and Module Federation.
+A simple React micro frontend example with three apps built with Vite and Module Federation:
+
+- `host/` (port 3000) loads components from the two remotes at runtime.
+- `remote/` (port 5001) exposes `Header`, which shows the cart count.
+- `products/` (port 5002) exposes `ProductList`, with an "Add to cart" button per product.
+
+Header and ProductList communicate only through the window `cart:add` CustomEvent (detail `{ id }`); they share no code or store.
 
 ## Run
 
 ```bash
 npm --prefix remote install
+npm --prefix products install
 npm --prefix host install
 npm --prefix remote run start
+npm --prefix products run start
 npm --prefix host run start
 ```
 
-Start the remote first, then the host (in a second terminal), and open http://localhost:3000.
+Start the remote and products first, then the host (each in its own terminal), and open http://localhost:3000.
 
 ## How it was built
 
