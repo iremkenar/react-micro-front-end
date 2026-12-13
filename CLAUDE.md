@@ -19,7 +19,16 @@ Remote (`remote/`): TypeScript, npm.
 - Run: `npm --prefix remote run start` (port 5001)
 - Test: `npm --prefix remote test`
 
-Host: TBD. Other commands live in `.factory/build-profile.md`.
+Host (`host/`): TypeScript, npm.
+
+- Install: `npm --prefix host install`
+- Run: `npm --prefix host run start` (port 3000)
+- Build: `npm --prefix host run build`
+- Test: `npm --prefix host test`
+
+Run order: start the remote first, then the host (the host loads `http://localhost:5001/remoteEntry.js`).
+
+Other commands live in `.factory/build-profile.md`.
 
 ## Configuration
 
