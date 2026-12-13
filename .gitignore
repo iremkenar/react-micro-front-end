@@ -1,3 +1,5 @@
 .factory/.env
 .factory/local/
 .factory-worktrees/
+node_modules/
+dist/

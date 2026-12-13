@@ -6,10 +6,10 @@
 
 ## Commands
 - Build: TBD (host/ and remote/ are each expected to have their own Vite build)
-- Test: TBD
+- Test: `npm --prefix remote test`
 - Clean: TBD
 - Lint / format: TBD
-- Run locally: TBD (the remote must be served before the host can load it)
+- Run locally: `npm --prefix remote run start` (port 5001, remote only; the remote must be served before the host can load it)
 
 ## Variants / Configurations
 - TBD

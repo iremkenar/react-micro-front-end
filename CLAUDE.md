@@ -13,7 +13,13 @@ The simplest possible React micro frontend example: a host app that loads a remo
 
 ## Build & Run
 
-TBD. The exact commands will live in `.factory/build-profile.md` once the apps exist.
+Remote (`remote/`): TypeScript, npm.
+
+- Install: `npm --prefix remote install`
+- Run: `npm --prefix remote run start` (port 5001)
+- Test: `npm --prefix remote test`
+
+Host: TBD. Other commands live in `.factory/build-profile.md`.
 
 ## Configuration
 
