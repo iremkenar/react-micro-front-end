@@ -2,7 +2,7 @@ import { defineConfig } from 'vitest/config';
 import react from '@vitejs/plugin-react';
 import { federation } from '@module-federation/vite';
 
-const stubbedRemoteIds = ['remote/Header', 'products/ProductList'];
+const stubbedRemoteIds = ['remote/Header', 'products/ProductList', 'products/PromoBanner'];
 
 export default defineConfig(({ mode }) => ({
   plugins: [

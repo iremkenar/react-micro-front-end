@@ -6,6 +6,8 @@ A simple React micro frontend example with three apps built with Vite and Module
 - `remote/` (port 5001) exposes `Header`, which shows the cart count.
 - `products/` (port 5002) exposes `ProductList`, with an "Add to cart" button per product.
 
+`products/` also exposes `PromoBanner`, a plain `<promo-banner>` Web Component with an open Shadow DOM that the host renders above the product list.
+
 Header and ProductList communicate only through the window `cart:add` CustomEvent (detail `{ id }`); they share no code or store.
 
 ## Run

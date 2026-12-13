@@ -10,6 +10,7 @@ export default defineConfig({
       filename: 'remoteEntry.js',
       exposes: {
         './ProductList': './src/ProductList.tsx',
+        './PromoBanner': './src/PromoBanner.ts',
       },
       shared: {
         react: { singleton: true },

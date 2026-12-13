@@ -4,6 +4,11 @@ declare module 'remote/Header' {
   export default Header;
 }
 
+declare module 'products/PromoBanner' {
+  const PromoBanner: CustomElementConstructor;
+  export default PromoBanner;
+}
+
 declare module 'products/ProductList' {
   import type { ComponentType } from 'react';
   const ProductList: ComponentType;
