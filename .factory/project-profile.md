@@ -6,20 +6,20 @@
 
 ## Overview
 - Name: react-micro-front-end
-- Type: monorepo (intended: two independent apps in one repository)
+- Type: monorepo (two independent apps in one repository, no root package.json)
 - Platforms: web
-- Description: The simplest possible React micro frontend example: a host app that loads a remote app at runtime, built with Vite and Module Federation. Nothing is implemented yet.
+- Description: The simplest possible React micro frontend example: a host app that loads a remote app at runtime, built with Vite and Module Federation.
 
 ## Tech Stack
-- Languages: TBD (TypeScript or JavaScript not decided)
-- Frameworks: React (intended); Module Federation (intended); exact packages and versions TBD
-- Build system / package manager: Vite (intended); package manager TBD
-- Test frameworks: TBD
+- Languages: TypeScript
+- Frameworks: React 19; Module Federation via @module-federation/vite
+- Build system / package manager: Vite; npm
+- Test frameworks: Vitest (jsdom, @testing-library/react)
 
 ## Structure
-- Apps (planned, not yet created):
-  - host -> host/ (web-app; consumes the remote)
-  - remote -> remote/ (web-app; exposes modules to the host)
+- Apps:
+  - host -> host/ (web-app, port 3000; consumes the remote)
+  - remote -> remote/ (web-app, port 5001; exposes ./Header to the host)
 - Modules: none
 
 ## Versioning
