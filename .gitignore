@@ -6,3 +6,5 @@ dist/
 @mf-types/
 .env
 .env.*
+.factory/
+CLAUDE.md
