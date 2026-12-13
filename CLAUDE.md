@@ -4,9 +4,9 @@ This file provides guidance for the AI assistant working in this repository.
 
 ## Project Overview
 
-The simplest possible React micro frontend example: a host app that loads a remote app at runtime, built with Vite and Module Federation. Nothing is implemented yet.
+The simplest possible React micro frontend example: a host app that loads a remote app at runtime, built with Vite and Module Federation.
 
-## Planned Layout
+## Layout
 
 - `host/` — the host app; consumes modules exposed by the remote.
 - `remote/` — the remote app; exposes modules to the host.
