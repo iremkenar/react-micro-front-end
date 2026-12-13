@@ -1,6 +1,6 @@
 # React Micro Frontend
 
-The simplest React micro frontend example: a host on port 3000 loads a `Header` component from a remote on port 5001 at runtime, using Vite and Module Federation.
+A simple React micro frontend example: a host on port 3000 loads a `Header` component from a remote on port 5001 at runtime, using Vite and Module Federation.
 
 ## Run
 
